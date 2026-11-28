@@ -1,0 +1,20 @@
+# Mnemosyne Archive
+
+A personal knowledge archive and structured research repository inspired by **Mnemosyne**—built for storing notes, book summaries, source references, and interconnected ideas.
+
+## Overview
+Reading widely and gathering insights only compounds when ideas remain retrievable and connected. `Mnemosyne Archive` helps to:
+- Organize research notes, literature summaries, and concept threads
+- Tag entries by theme, source, and status for fast discovery
+- Build a lasting personal knowledge base rather than scattered notes
+
+## Planned Modules
+- `entries/`: Structured note templates, summaries, and topic collections
+- `indexer/`: Tagging, cross-referencing, and search helpers
+- `exporters/`: Clean Markdown and summary generation utilities
+
+## Engineering Mindset
+Memory improves when knowledge is structured with intent and revisited deliberately. `Mnemosyne Archive` treats personal learning like a well-indexed library.
+
+## Status
+Initial repository and archive schema in progress.
